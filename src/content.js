@@ -75,6 +75,74 @@
     }
   }
 
+  // Sur un site de vidéo, une fenêtre propose de flouter toute la page :
+  // l'extension ne peut pas lire ce qui est dit ou montré dans la vidéo.
+  const PAGE_ATTR = 'data-zenitude-page'
+  const top = window === window.top
+  let prompt = null
+  let promptUrl = location.href
+  let dismissed = false
+
+  const pageBlurred = () => document.documentElement.getAttribute(PAGE_ATTR) === 'blurred'
+
+  function isVideoPage() {
+    return ZEN.isPaused(location.hostname, ZEN.VIDEO_SITES) || !!document.querySelector('video')
+  }
+
+  function setPageBlur(on) {
+    if (on) {
+      document.documentElement.setAttribute(PAGE_ATTR, 'blurred')
+      for (const video of document.querySelectorAll('video')) video.pause()
+    } else {
+      document.documentElement.removeAttribute(PAGE_ATTR)
+    }
+  }
+
+  function buildPrompt() {
+    const host = document.createElement('zenitude-prompt')
+    host.style.cssText = 'all:initial;position:fixed;right:16px;bottom:16px;z-index:2147483647'
+    const root = host.attachShadow({ mode: 'closed' })
+    root.innerHTML = `<style>
+      div { width: 280px; padding: 16px; border-radius: 4px; background: #111522; color: #f3eee5;
+        font: 400 14px/1.45 system-ui, "Segoe UI", Roboto, Arial, sans-serif; }
+      p { margin: 0 0 12px; }
+      button { font: inherit; cursor: pointer; border: 0; border-radius: 4px; }
+      #main { padding: 8px 16px; background: #e0a083; color: #111522; font-weight: 700; }
+      #skip { margin-left: 12px; padding: 0; background: none; color: #e0a083; text-decoration: underline; }
+      button:focus-visible { outline: 2px solid #f3eee5; outline-offset: 2px; }
+    </style><div role="dialog" aria-label="Zenitude"><p></p><button id="main"></button><button id="skip"></button></div>`
+    const text = root.querySelector('p')
+    const main = root.getElementById('main')
+    const skip = root.getElementById('skip')
+    skip.textContent = chrome.i18n.getMessage('ignore')
+    main.addEventListener('click', () => { setPageBlur(!pageBlurred()); updatePrompt() })
+    skip.addEventListener('click', () => { dismissed = true; updatePrompt() })
+    return { host, text, main, skip }
+  }
+
+  function updatePrompt() {
+    if (!top || !document.documentElement) return
+    if (location.href !== promptUrl) {
+      // Nouvelle page sur un site qui ne recharge pas (YouTube) : on repart de zéro.
+      promptUrl = location.href
+      dismissed = false
+      setPageBlur(false)
+    }
+    if (!active) setPageBlur(false)
+    const blurred = pageBlurred()
+    const count = document.querySelectorAll(`[${ATTR}="hidden"]`).length
+    const show = active && (blurred || (!dismissed && count > 0 && isVideoPage()))
+    if (!show) {
+      prompt?.host.remove()
+      return
+    }
+    prompt ??= buildPrompt()
+    prompt.text.textContent = chrome.i18n.getMessage(blurred ? 'pageBlurred' : 'pagePrompt')
+    prompt.main.textContent = chrome.i18n.getMessage(blurred ? 'showPage' : 'blurPage')
+    prompt.skip.hidden = blurred
+    if (!prompt.host.isConnected) document.documentElement.append(prompt.host)
+  }
+
   function flush() {
     timer = null
     if (!active) return queue.clear()
@@ -82,6 +150,7 @@
     queue.clear()
     dropStale()
     for (const node of nodes) scan(node)
+    updatePrompt()
   }
 
   function enqueue(node) {
@@ -108,6 +177,7 @@
     active = settings.enabled && !!regex && !ZEN.isPaused(location.hostname, settings.pausedSites)
     clear()
     if (active && document.documentElement) scan(document.documentElement)
+    updatePrompt()
   }
 
   observer.observe(document, {
@@ -125,6 +195,7 @@
     event.preventDefault()
     event.stopImmediatePropagation()
     el.setAttribute(ATTR, 'shown')
+    updatePrompt()
   }, true)
 
   // Le choix du pays dans le popup ne doit pas remasquer les blocs déjà affichés.

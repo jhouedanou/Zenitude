@@ -7,3 +7,9 @@
 [data-zenitude="hidden"] * {
   pointer-events: none !important;
 }
+
+html[data-zenitude-page="blurred"] body {
+  filter: blur(28px) !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}

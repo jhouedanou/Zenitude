@@ -17,6 +17,12 @@ const ZEN = {
     country: 'CI'
   },
 
+  // Sites de vidéo : l'extension y propose de flouter toute la page.
+  VIDEO_SITES: [
+    'youtube.com', 'dailymotion.com', 'vimeo.com', 'twitch.tv', 'tiktok.com',
+    'netflix.com', 'primevideo.com', 'disneyplus.com', 'canalplus.com'
+  ],
+
   load() {
     return chrome.storage.sync.get(ZEN.DEFAULTS)
   },

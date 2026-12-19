@@ -1,28 +1,110 @@
 {
-  "description": { "message": "Hides Avengers: Doomsday and Secret Wars spoilers on every site, with your own keywords, and shows where to watch Marvel titles in Africa." },
-  "tabSpoilers": { "message": "Spoilers" },
-  "tabWatch": { "message": "Where to watch" },
-  "enable": { "message": "Hide spoilers" },
-  "pauseOn": { "message": "Hide nothing on $HOST$", "placeholders": { "host": { "content": "$1" } } },
-  "countNone": { "message": "No block hidden on this page." },
-  "countOne": { "message": "1 block hidden on this page. Click it to show it." },
-  "countMany": { "message": "$COUNT$ blocks hidden on this page. Click a block to show it.", "placeholders": { "count": { "content": "$1" } } },
-  "noPage": { "message": "Zenitude cannot read this page." },
-  "editKeywords": { "message": "Edit keywords" },
-  "country": { "message": "Country" },
-  "noOffer": { "message": "No offer listed" },
-  "notCovered": { "message": "JustWatch does not cover this country." },
-  "searchMore": { "message": "Search another title on JustWatch" },
-  "checkedOn": { "message": "JustWatch data collected on $DATE$.", "placeholders": { "date": { "content": "$1" } } },
-  "kindSub": { "message": "subscription" },
-  "kindFree": { "message": "free" },
-  "kindRent": { "message": "rent" },
-  "kindBuy": { "message": "buy" },
-  "kindCinema": { "message": "cinema" },
-  "optionsTitle": { "message": "Zenitude settings" },
-  "keywordsLabel": { "message": "Keywords to hide, one per line" },
-  "sitesLabel": { "message": "Sites where nothing is hidden, one per line" },
-  "save": { "message": "Save" },
-  "reset": { "message": "Restore default keywords" },
-  "saved": { "message": "Settings saved." }
+  "description": {
+    "message": "Hides Avengers: Doomsday and Secret Wars spoilers on every site, with your own keywords, and shows where to watch Marvel titles in Africa."
+  },
+  "tabSpoilers": {
+    "message": "Spoilers"
+  },
+  "tabWatch": {
+    "message": "Where to watch"
+  },
+  "enable": {
+    "message": "Hide spoilers"
+  },
+  "pauseOn": {
+    "message": "Hide nothing on $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1"
+      }
+    }
+  },
+  "countNone": {
+    "message": "No block hidden on this page."
+  },
+  "countOne": {
+    "message": "1 block hidden on this page. Click it to show it."
+  },
+  "countMany": {
+    "message": "$COUNT$ blocks hidden on this page. Click a block to show it.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "noPage": {
+    "message": "Zenitude cannot read this page."
+  },
+  "editKeywords": {
+    "message": "Edit keywords"
+  },
+  "country": {
+    "message": "Country"
+  },
+  "noOffer": {
+    "message": "No offer listed"
+  },
+  "notCovered": {
+    "message": "JustWatch does not cover this country."
+  },
+  "searchMore": {
+    "message": "Search another title on JustWatch"
+  },
+  "checkedOn": {
+    "message": "JustWatch data collected on $DATE$.",
+    "placeholders": {
+      "date": {
+        "content": "$1"
+      }
+    }
+  },
+  "kindSub": {
+    "message": "subscription"
+  },
+  "kindFree": {
+    "message": "free"
+  },
+  "kindRent": {
+    "message": "rent"
+  },
+  "kindBuy": {
+    "message": "buy"
+  },
+  "kindCinema": {
+    "message": "cinema"
+  },
+  "optionsTitle": {
+    "message": "Zenitude settings"
+  },
+  "keywordsLabel": {
+    "message": "Keywords to hide, one per line"
+  },
+  "sitesLabel": {
+    "message": "Sites where nothing is hidden, one per line"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "reset": {
+    "message": "Restore default keywords"
+  },
+  "saved": {
+    "message": "Settings saved."
+  },
+  "pagePrompt": {
+    "message": "Zenitude found spoilers on this page."
+  },
+  "blurPage": {
+    "message": "Blur the whole page"
+  },
+  "ignore": {
+    "message": "Ignore"
+  },
+  "pageBlurred": {
+    "message": "Page blurred by Zenitude."
+  },
+  "showPage": {
+    "message": "Show the page"
+  }
 }

@@ -8,6 +8,7 @@ Extension Chrome qui masque les spoilers d'Avengers: Doomsday et de Secret Wars 
 
 - Elle floute tout bloc de page (paragraphe, titre, carte, vignette) qui contient un de vos mots-clés. Un clic sur le bloc l'affiche.
 - Elle suit les pages qui chargent du contenu en continu, comme YouTube, X, Facebook ou Reddit.
+- Sur un site de vidéo (YouTube, Dailymotion, Vimeo, Twitch, TikTok, Netflix, Prime Video, Disney+, Canal+, ou toute page qui contient une vidéo), quand elle détecte un spoiler, une fenêtre propose de flouter toute la page et met la vidéo en pause.
 - La liste de mots-clés est à vous. Vous pouvez y mettre un autre film, une série ou un match.
 - Vous pouvez la mettre en pause sur un site.
 - L'onglet « Où regarder » montre, pour chacun des 54 pays africains, les offres légales que JustWatch recense pour Loki, Infinity War, Endgame, Shang-Chi, Thunderbolts*, Les 4 Fantastiques : Premiers pas et Doomsday.
@@ -34,6 +35,7 @@ Chrome extension that hides Avengers: Doomsday and Secret Wars spoilers on every
 
 - It blurs any block of a page (paragraph, heading, card, thumbnail) that contains one of your keywords. Click a block to show it.
 - It follows pages that keep loading content, such as YouTube, X, Facebook or Reddit.
+- On a video site, or any page with a video, when it finds a spoiler, a small window offers to blur the whole page and pauses the video.
 - The keyword list is yours, and a site can be paused.
 - The "Where to watch" tab shows, for each of the 54 African countries, the legal offers JustWatch lists for seven Marvel titles.
 
