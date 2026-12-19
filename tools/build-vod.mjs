@@ -24,6 +24,7 @@ const TITLES = [
   { id: 'loki', query: 'Loki', year: 2021, type: 'SHOW', fr: 'Loki (série)', en: 'Loki (series)' },
   { id: 'infinity-war', query: 'Avengers Infinity War', year: 2018, type: 'MOVIE', fr: 'Avengers: Infinity War', en: 'Avengers: Infinity War' },
   { id: 'endgame', query: 'Avengers Endgame', year: 2019, type: 'MOVIE', fr: 'Avengers: Endgame', en: 'Avengers: Endgame' },
+  { id: 'shang-chi', query: 'Shang-Chi Legend of the Ten Rings', year: 2021, type: 'MOVIE', fr: 'Shang-Chi et la Légende des Dix Anneaux', en: 'Shang-Chi and the Legend of the Ten Rings' },
   { id: 'thunderbolts', query: 'Thunderbolts', year: 2025, type: 'MOVIE', fr: 'Thunderbolts*', en: 'Thunderbolts*' },
   { id: 'fantastic-four', query: 'Fantastic Four First Steps', year: 2025, type: 'MOVIE', fr: 'Les 4 Fantastiques : Premiers pas', en: 'The Fantastic Four: First Steps' },
   { id: 'doomsday', query: 'Avengers Doomsday', year: 2026, type: 'MOVIE', fr: 'Avengers: Doomsday', en: 'Avengers: Doomsday' }
