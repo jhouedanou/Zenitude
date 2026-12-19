@@ -1,0 +1,1180 @@
+{
+  "source": "JustWatch",
+  "checkedOn": "2026-12-19",
+  "titles": [
+    {
+      "id": "loki",
+      "fr": "Loki (série)",
+      "en": "Loki (series)"
+    },
+    {
+      "id": "infinity-war",
+      "fr": "Avengers: Infinity War",
+      "en": "Avengers: Infinity War"
+    },
+    {
+      "id": "endgame",
+      "fr": "Avengers: Endgame",
+      "en": "Avengers: Endgame"
+    },
+    {
+      "id": "thunderbolts",
+      "fr": "Thunderbolts*",
+      "en": "Thunderbolts*"
+    },
+    {
+      "id": "fantastic-four",
+      "fr": "Les 4 Fantastiques : Premiers pas",
+      "en": "The Fantastic Four: First Steps"
+    },
+    {
+      "id": "doomsday",
+      "fr": "Avengers: Doomsday",
+      "en": "Avengers: Doomsday"
+    }
+  ],
+  "countries": [
+    {
+      "code": "ZA",
+      "fr": "Afrique du Sud",
+      "en": "South Africa",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "path": "/za/tv-series/loki",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            }
+          ]
+        },
+        "infinity-war": {
+          "path": "/za/movie/avengers-infinity-war",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            },
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "endgame": {
+          "path": "/za/movie/avengers-endgame",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            },
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "thunderbolts": {
+          "path": "/za/movie/thunderbolts",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            },
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "fantastic-four": {
+          "path": "/za/movie/the-fantastic-four",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            },
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "doomsday": {
+          "path": "/za/movie/avengers-the-kang-dynasty",
+          "offers": []
+        }
+      },
+      "search": "/za/search"
+    },
+    {
+      "code": "DZ",
+      "fr": "Algérie",
+      "en": "Algeria",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/dz/search"
+    },
+    {
+      "code": "AO",
+      "fr": "Angola",
+      "en": "Angola",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/ao/busca"
+    },
+    {
+      "code": "BJ",
+      "fr": "Bénin",
+      "en": "Benin",
+      "covered": false
+    },
+    {
+      "code": "BW",
+      "fr": "Botswana",
+      "en": "Botswana",
+      "covered": false
+    },
+    {
+      "code": "BF",
+      "fr": "Burkina Faso",
+      "en": "Burkina Faso",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/bf/recherche"
+    },
+    {
+      "code": "BI",
+      "fr": "Burundi",
+      "en": "Burundi",
+      "covered": false
+    },
+    {
+      "code": "CM",
+      "fr": "Cameroun",
+      "en": "Cameroon",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/cm/search"
+    },
+    {
+      "code": "CV",
+      "fr": "Cap-Vert",
+      "en": "Cape Verde",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": [
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "fantastic-four": {
+          "offers": [
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/cv/busca"
+    },
+    {
+      "code": "CF",
+      "fr": "Centrafrique",
+      "en": "Central African Republic",
+      "covered": false
+    },
+    {
+      "code": "KM",
+      "fr": "Comores",
+      "en": "Comoros",
+      "covered": false
+    },
+    {
+      "code": "CG",
+      "fr": "Congo",
+      "en": "Congo",
+      "covered": false
+    },
+    {
+      "code": "CI",
+      "fr": "Côte d'Ivoire",
+      "en": "Ivory Coast",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/ci/recherche"
+    },
+    {
+      "code": "DJ",
+      "fr": "Djibouti",
+      "en": "Djibouti",
+      "covered": false
+    },
+    {
+      "code": "EG",
+      "fr": "Égypte",
+      "en": "Egypt",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "path": "/eg/tv-show/loki",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            }
+          ]
+        },
+        "infinity-war": {
+          "path": "/eg/movie/lmntqmwn-hrb-llnhy-y",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            },
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "endgame": {
+          "path": "/eg/movie/lmntqmwn-nhy-ll-b",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            },
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "thunderbolts": {
+          "path": "/eg/movie/thunderbolts",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            },
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "fantastic-four": {
+          "path": "/eg/movie/the-fantastic-four",
+          "offers": [
+            {
+              "service": "Disney Plus",
+              "kinds": [
+                "sub"
+              ]
+            },
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "doomsday": {
+          "path": "/eg/movie/avengers-the-kang-dynasty",
+          "offers": [
+            {
+              "service": "VOX Cinemas",
+              "kinds": [
+                "cinema"
+              ]
+            }
+          ]
+        }
+      },
+      "search": "/eg/search"
+    },
+    {
+      "code": "ER",
+      "fr": "Érythrée",
+      "en": "Eritrea",
+      "covered": false
+    },
+    {
+      "code": "SZ",
+      "fr": "Eswatini",
+      "en": "Eswatini",
+      "covered": false
+    },
+    {
+      "code": "ET",
+      "fr": "Éthiopie",
+      "en": "Ethiopia",
+      "covered": false
+    },
+    {
+      "code": "GA",
+      "fr": "Gabon",
+      "en": "Gabon",
+      "covered": false
+    },
+    {
+      "code": "GM",
+      "fr": "Gambie",
+      "en": "Gambia",
+      "covered": false
+    },
+    {
+      "code": "GH",
+      "fr": "Ghana",
+      "en": "Ghana",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": [
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "fantastic-four": {
+          "offers": [
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/gh/search"
+    },
+    {
+      "code": "GN",
+      "fr": "Guinée",
+      "en": "Guinea",
+      "covered": false
+    },
+    {
+      "code": "GQ",
+      "fr": "Guinée équatoriale",
+      "en": "Equatorial Guinea",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/gq/buscar"
+    },
+    {
+      "code": "GW",
+      "fr": "Guinée-Bissau",
+      "en": "Guinea-Bissau",
+      "covered": false
+    },
+    {
+      "code": "KE",
+      "fr": "Kenya",
+      "en": "Kenya",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/ke/search"
+    },
+    {
+      "code": "LS",
+      "fr": "Lesotho",
+      "en": "Lesotho",
+      "covered": false
+    },
+    {
+      "code": "LR",
+      "fr": "Liberia",
+      "en": "Liberia",
+      "covered": false
+    },
+    {
+      "code": "LY",
+      "fr": "Libye",
+      "en": "Libya",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/ly/search"
+    },
+    {
+      "code": "MG",
+      "fr": "Madagascar",
+      "en": "Madagascar",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/mg/recherche"
+    },
+    {
+      "code": "MW",
+      "fr": "Malawi",
+      "en": "Malawi",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/mw/search"
+    },
+    {
+      "code": "ML",
+      "fr": "Mali",
+      "en": "Mali",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/ml/recherche"
+    },
+    {
+      "code": "MA",
+      "fr": "Maroc",
+      "en": "Morocco",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/ma/search"
+    },
+    {
+      "code": "MU",
+      "fr": "Maurice",
+      "en": "Mauritius",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/mu/recherche"
+    },
+    {
+      "code": "MR",
+      "fr": "Mauritanie",
+      "en": "Mauritania",
+      "covered": false
+    },
+    {
+      "code": "MZ",
+      "fr": "Mozambique",
+      "en": "Mozambique",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": [
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "fantastic-four": {
+          "offers": [
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/mz/busca"
+    },
+    {
+      "code": "NA",
+      "fr": "Namibie",
+      "en": "Namibia",
+      "covered": false
+    },
+    {
+      "code": "NE",
+      "fr": "Niger",
+      "en": "Niger",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/ne/recherche"
+    },
+    {
+      "code": "NG",
+      "fr": "Nigeria",
+      "en": "Nigeria",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/ng/search"
+    },
+    {
+      "code": "UG",
+      "fr": "Ouganda",
+      "en": "Uganda",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": [
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "fantastic-four": {
+          "offers": [
+            {
+              "service": "Apple TV Store",
+              "kinds": [
+                "buy",
+                "rent"
+              ]
+            }
+          ]
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/ug/search"
+    },
+    {
+      "code": "CD",
+      "fr": "RD Congo",
+      "en": "DR Congo",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/cd/recherche"
+    },
+    {
+      "code": "RW",
+      "fr": "Rwanda",
+      "en": "Rwanda",
+      "covered": false
+    },
+    {
+      "code": "ST",
+      "fr": "Sao Tomé-et-Principe",
+      "en": "Sao Tome and Principe",
+      "covered": false
+    },
+    {
+      "code": "SN",
+      "fr": "Sénégal",
+      "en": "Senegal",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/sn/recherche"
+    },
+    {
+      "code": "SC",
+      "fr": "Seychelles",
+      "en": "Seychelles",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/sc/recherche"
+    },
+    {
+      "code": "SL",
+      "fr": "Sierra Leone",
+      "en": "Sierra Leone",
+      "covered": false
+    },
+    {
+      "code": "SO",
+      "fr": "Somalie",
+      "en": "Somalia",
+      "covered": false
+    },
+    {
+      "code": "SD",
+      "fr": "Soudan",
+      "en": "Sudan",
+      "covered": false
+    },
+    {
+      "code": "SS",
+      "fr": "Soudan du Sud",
+      "en": "South Sudan",
+      "covered": false
+    },
+    {
+      "code": "TZ",
+      "fr": "Tanzanie",
+      "en": "Tanzania",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/tz"
+    },
+    {
+      "code": "TD",
+      "fr": "Tchad",
+      "en": "Chad",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/td/search"
+    },
+    {
+      "code": "TG",
+      "fr": "Togo",
+      "en": "Togo",
+      "covered": false
+    },
+    {
+      "code": "TN",
+      "fr": "Tunisie",
+      "en": "Tunisia",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/tn/search"
+    },
+    {
+      "code": "ZM",
+      "fr": "Zambie",
+      "en": "Zambia",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/zm/search"
+    },
+    {
+      "code": "ZW",
+      "fr": "Zimbabwe",
+      "en": "Zimbabwe",
+      "covered": true,
+      "titles": {
+        "loki": {
+          "offers": []
+        },
+        "infinity-war": {
+          "offers": []
+        },
+        "endgame": {
+          "offers": []
+        },
+        "thunderbolts": {
+          "offers": []
+        },
+        "fantastic-four": {
+          "offers": []
+        },
+        "doomsday": {
+          "offers": []
+        }
+      },
+      "search": "/zw/search"
+    }
+  ]
+}

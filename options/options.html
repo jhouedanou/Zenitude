@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Zenitude</title>
+  <link rel="stylesheet" href="../popup/ui.css">
+  <style>body { max-width: 560px; margin: 0 auto; padding: 32px 16px; min-height: 100vh; } html { background: #111522; } textarea { min-height: 220px; resize: vertical; } .actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }</style>
+</head>
+<body>
+  <h1 data-i18n="optionsTitle"></h1>
+  <label><span data-i18n="keywordsLabel"></span><textarea id="keywords" spellcheck="false"></textarea></label>
+  <label><span data-i18n="sitesLabel"></span><textarea id="sites" spellcheck="false" style="min-height: 100px"></textarea></label>
+  <p class="actions">
+    <button class="primary" id="save" data-i18n="save"></button>
+    <button class="link" id="reset" data-i18n="reset"></button>
+  </p>
+  <p id="status" role="status"></p>
+  <script src="../src/defaults.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

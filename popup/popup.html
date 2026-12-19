@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Zenitude</title>
+  <link rel="stylesheet" href="ui.css">
+  <style>body { width: 340px; }</style>
+</head>
+<body>
+  <h1>Zenitude</h1>
+  <nav role="tablist">
+    <button class="link" role="tab" id="tab-spoilers" aria-controls="view-spoilers" aria-selected="true" data-i18n="tabSpoilers"></button>
+    <button class="link" role="tab" id="tab-watch" aria-controls="view-watch" aria-selected="false" data-i18n="tabWatch"></button>
+  </nav>
+
+  <section id="view-spoilers" role="tabpanel" aria-labelledby="tab-spoilers">
+    <label><input type="checkbox" id="enabled"><span data-i18n="enable"></span></label>
+    <label id="pause-row" hidden><input type="checkbox" id="paused"><span id="pause-text"></span></label>
+    <p id="count"></p>
+    <button class="link" id="open-options" data-i18n="editKeywords"></button>
+  </section>
+
+  <section id="view-watch" role="tabpanel" aria-labelledby="tab-watch" hidden>
+    <label><span data-i18n="country"></span><select id="country"></select></label>
+    <div id="titles"></div>
+    <p id="search-row"><a id="search" target="_blank" rel="noopener" data-i18n="searchMore"></a></p>
+    <p id="checked"></p>
+  </section>
+
+  <script src="../src/defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

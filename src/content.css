@@ -1,0 +1,9 @@
+[data-zenitude="hidden"] {
+  filter: blur(14px) !important;
+  cursor: pointer !important;
+  user-select: none !important;
+}
+
+[data-zenitude="hidden"] * {
+  pointer-events: none !important;
+}
